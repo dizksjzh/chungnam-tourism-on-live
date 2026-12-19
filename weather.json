@@ -1,0 +1,1285 @@
+{
+ "generatedAt": "2026-12-19T10:01:07.428Z",
+ "base": {
+  "base_date": "20261219",
+  "base_time": "1700"
+ },
+ "source": "기상청 「단기예보 조회서비스」·「중기예보 조회서비스」 (공공누리 제1유형)",
+ "regions": {
+  "천안시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 3,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -8,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "공주시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 3,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -7,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "보령시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 2,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 4,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": 0,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": 1,
+    "tmax": 8,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": 1,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "아산시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 2,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": 0,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 6,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "서산시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 8,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 6,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "논산시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 5,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 10,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 8,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "계룡시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 60,
+    "sky": 4,
+    "pty": 3,
+    "tmin": -6,
+    "tmax": 3,
+    "skyText": "흐림",
+    "ptyText": "눈",
+    "outdoor": "bad"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 6,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -8,
+    "tmax": -2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "당진시": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 2,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-23": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": 0,
+    "tmax": 8,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 6,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "금산군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 60,
+    "sky": 4,
+    "pty": 3,
+    "tmin": -6,
+    "tmax": 3,
+    "skyText": "흐림",
+    "ptyText": "눈",
+    "outdoor": "bad"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 5,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 10,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 8,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -7,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "부여군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 6,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 8,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "서천군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -4,
+    "tmax": 4,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 5,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 8,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "청양군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 2,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -7,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "홍성군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 3,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": 5,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 0,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "예산군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": -1,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 2,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -2,
+    "tmax": 6,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 10,
+    "sky": 1,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 6,
+    "skyText": "맑음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -6,
+    "tmax": 0,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  },
+  "태안군": {
+   "2026-12-19": {
+    "pop": 30,
+    "sky": 4,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 0,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-20": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 3,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-21": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -3,
+    "tmax": 4,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso"
+   },
+   "2026-12-22": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 7,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-23": {
+    "pop": 20,
+    "sky": 3,
+    "pty": 0,
+    "tmin": 1,
+    "tmax": 8,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "good"
+   },
+   "2026-12-24": {
+    "pop": 10,
+    "sky": 4,
+    "pty": 0,
+    "tmin": 0,
+    "tmax": 7,
+    "skyText": "흐림",
+    "ptyText": "",
+    "outdoor": "good",
+    "source": "mid"
+   },
+   "2026-12-25": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -1,
+    "tmax": 2,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   },
+   "2026-12-26": {
+    "pop": 30,
+    "sky": 3,
+    "pty": 0,
+    "tmin": -5,
+    "tmax": -1,
+    "skyText": "구름많음",
+    "ptyText": "",
+    "outdoor": "soso",
+    "source": "mid"
+   }
+  }
+ }
+}
